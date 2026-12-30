@@ -1,0 +1,17 @@
+{
+  "name": "winter-cornerloom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fit one extra tile between four square grids, then export fifteen geometric constructions in Kaggle’s packing format.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/cornerloom/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/cornerloom/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py cornerloom"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
